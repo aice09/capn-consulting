@@ -1,0 +1,99 @@
+:root {
+  --capn-dark: #0b1220;
+  --capn-dark-alt: #111827;
+  --capn-cyan: #0dcaf0;
+  --capn-text-soft: #cbd5e1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--capn-dark);
+  color: #f8f9fa;
+}
+
+.text-soft {
+  color: var(--capn-text-soft) !important;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #0b1220 0%, #0f172a 45%, #12343b 100%);
+}
+
+.glass-card {
+  background-color: rgba(255, 255, 255, 0.04);
+  border-radius: 1.25rem;
+}
+
+.soft-card {
+  background-color: rgba(255, 255, 255, 0.03);
+  border-radius: 1rem;
+}
+
+.brand-chip {
+  background-color: rgba(13, 202, 240, 0.15);
+  color: var(--capn-cyan);
+}
+
+.logo-box {
+  width: 72px;
+  height: 72px;
+  background: var(--capn-cyan);
+  color: var(--capn-dark);
+  font-size: 24px;
+}
+
+.icon-badge {
+  width: 48px;
+  height: 48px;
+  background: var(--capn-cyan);
+  color: var(--capn-dark);
+}
+
+.arch-box {
+  background: #020617;
+  color: #a7f3d0;
+  font-family: monospace;
+  line-height: 1.8;
+  border-radius: 1rem;
+}
+
+.section-border {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.contact-card {
+  background-color: rgba(13, 202, 240, 0.10);
+  border-radius: 1.25rem;
+}
+
+.form-control,
+.form-select {
+  background-color: #111827;
+  color: #f8f9fa;
+  border-color: #495057;
+}
+
+.form-control::placeholder {
+  color: #94a3b8;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: #111827;
+  color: #f8f9fa;
+  border-color: var(--capn-cyan);
+  box-shadow: 0 0 0 0.25rem rgba(13, 202, 240, 0.15);
+}
+
+.navbar {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.py-6 {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
